@@ -1,0 +1,4 @@
+This is test2.txt file
+
+Am I trying to learn git again? God, it's been 3 months since I last touched it, so yep starting again from scratch, hope it works!!
+Byeee!!
